@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "family": "BSD",
+  "role": "lab",
+  "visibility": "public",
+  "book": "BSDResearch",
+  "cutover": "staged",
+  "legacy_authority_preserved": true
+}
